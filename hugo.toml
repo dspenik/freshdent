@@ -22,11 +22,11 @@ disableKinds = ['taxonomy', 'term']
 
   # Popup okno (dovolená, zastup, atd.)
   [params.popup]
-    enabled = false
+    enabled = true
     title = 'Upozornění'
     message = '''
 Zubní ordinace ve dnech 
-26.11.- 27.11.2026 ZAVŘENA!
+21.12.2026 - 3.1.2027 ZAVŘENA!
 
 '''
 
